@@ -1,0 +1,13 @@
+{
+  "name": "twalker-servicenow",
+  "owner": {
+    "name": "Thomas Walker"
+  },
+  "plugins": [
+    {
+      "name": "servicenow",
+      "source": "./plugin",
+      "description": "Semantic + keyword search over ServiceNow instances, product docs, curated knowledge, and the community forums."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "servicenow",
+  "version": "0.1.0",
+  "description": "Search and inspect ServiceNow instances: code search across indexed application files, product documentation, curated knowledge and Known-Error articles, community threads, live record reads, schema lookups, and version-history diffs.",
+  "author": {
+    "name": "Thomas Walker"
+  }
+}

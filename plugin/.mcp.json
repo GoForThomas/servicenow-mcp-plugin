@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "servicenow": {
+      "type": "http",
+      "url": "https://REPLACE_WITH_MCP_ENDPOINT/mcp"
+    }
+  }
+}
