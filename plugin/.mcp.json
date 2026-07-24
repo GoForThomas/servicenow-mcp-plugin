@@ -2,7 +2,7 @@
   "mcpServers": {
     "servicenow": {
       "type": "http",
-      "url": "https://REPLACE_WITH_MCP_ENDPOINT/mcp"
+      "url": "https://sn-mcp.goforthom.as/mcp"
     }
   }
 }
