@@ -7,7 +7,7 @@ this plugin only needs its deployed endpoint.)
 ## Install
 
 ```
-/plugin marketplace add TWalkerVeracity/servicenow-mcp-plugin
+/plugin marketplace add GoForThomas/servicenow-mcp-plugin
 /plugin install servicenow@twalker-servicenow
 ```
 
